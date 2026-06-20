@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCP Scorekeeper • Blue & Gold Pool Edition</title>
+    <link rel="stylesheet" href="scorekeeper-styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>WCP SCOREKEEPER</h1>
+        <p class="subtitle">Blue & Gold Pool Edition</p>
+    </div>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="nav-tabs">
+            <button class="nav-btn active" data-tab="lineups">Pre-Game Lineups</button>
+            <button class="nav-btn" data-tab="scorekeeper">Match Overview</button>
+            <button class="nav-btn" data-tab="scores">Final Scores</button>
+        </nav>
+
+        <!-- TAB 1: Pre-Game Lineups -->
+        <section id="lineups-tab" class="tab-content active">
+            <div class="section-label">PRE-GAME LINEUPS</div>
+            
+            <div class="teams-setup">
+                <!-- Home Team -->
+                <div class="team-section">
+                    <h2>HOME TEAM</h2>
+                    <input type="text" id="homeTeamName" class="team-input" placeholder="Enter team name" value="HOME">
+                    <div class="players-grid">
+                        <input type="text" class="player-input home-player" placeholder="Player 1" maxlength="20">
+                        <input type="text" class="player-input home-player" placeholder="Player 2" maxlength="20">
+                        <input type="text" class="player-input home-player" placeholder="Player 3" maxlength="20">
+                        <input type="text" class="player-input home-player" placeholder="Player 4" maxlength="20">
+                        <input type="text" class="player-input home-player" placeholder="Player 5" maxlength="20">
+                    </div>
+                </div>
+
+                <!-- Visitors Team -->
+                <div class="team-section">
+                    <h2>VISITORS TEAM</h2>
+                    <input type="text" id="visitorTeamName" class="team-input" placeholder="Enter team name" value="VISITORS">
+                    <div class="players-grid">
+                        <input type="text" class="player-input visitor-player" placeholder="Player 1" maxlength="20">
+                        <input type="text" class="player-input visitor-player" placeholder="Player 2" maxlength="20">
+                        <input type="text" class="player-input visitor-player" placeholder="Player 3" maxlength="20">
+                        <input type="text" class="player-input visitor-player" placeholder="Player 4" maxlength="20">
+                        <input type="text" class="player-input visitor-player" placeholder="Player 5" maxlength="20">
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-primary" id="startMatch">START MATCH</button>
+        </section>
+
+        <!-- TAB 2: Scorekeeper Overview -->
+        <section id="scorekeeper-tab" class="tab-content">
+            <div class="section-label">SCOREKEEPER</div>
+            
+            <div class="rounds-container" id="roundsContainer">
+                <!-- Rounds will be generated dynamically here -->
+            </div>
+        </section>
+
+        <!-- TAB 3: Final Scores -->
+        <section id="scores-tab" class="tab-content">
+            <div class="section-label">FINAL SCORES</div>
+            
+            <div class="scores-dashboard">
+                <div class="team-score">
+                    <h2 id="homeFinalTeam">HOME</h2>
+                    <div class="final-score" id="homeFinalScore">0</div>
+                </div>
+                
+                <div class="vs-divider">VS</div>
+                
+                <div class="team-score">
+                    <h2 id="visitorFinalTeam">VISITORS</h2>
+                    <div class="final-score" id="visitorFinalScore">0</div>
+                </div>
+            </div>
+
+            <div class="match-history" id="matchHistory">
+                <!-- Match results will be displayed here -->
+            </div>
+
+            <button class="btn-secondary" id="resetMatch">RESET MATCH</button>
+        </section>
+    </div>
+
+    <script src="scorekeeper.js"></script>
+</body>
+</html>
